@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <meta charset="UTF-8">
+        <title>Лабораторная работа №1</title>
+        <link rel="stylesheet" href="style.css" />
+        <script src="script.js" defer></script>
+
+</head>
+<body>
+    
+    <button id="burger-btn" aria-expanded="false">Меню</button>
+    <nav id="main-nav">
+        <ul>
+            <li><a href="#">Главная</a></li>
+            <li><a href="#">Обо мне</a></li>
+            <li><a href="#">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <div class="content">
+        
+        <div class="content-left">
+            <h1>Это моя первая HTML страница html</h1>
+
+            <h1>О себе: Меня зовут Эмилия</h1>
+            <p><b>Город:</b><i>Самара</i></p>
+            <p><b>Учеб.зав.:</b><i>СГЭУ</i></p>
+    
+            <p>
+                <b>О себе: </b>
+                <i>Родилась во Владивостоке. Люблю рисовать. Любимое животное: собака.</i> 
+                Любимое время года: весна <del> Люблю кошек</del>
+            </p>
+
+            <h2>Какие фильмы мне нравятся:</h2>
+                <ul>
+                    <li>Титаник</li>
+                    <li>Брилиантовая рука</li>
+                    <li>Аватар</li>
+                </ul>
+
+
+            <h2>Какая музыка мне нравятся:</h2>
+                <ol>
+                    <li>Рок</li>
+                    <li>Джаз</li>
+                    <li>Классика</li>
+                </ol>
+
+            <h2>Как связаться со мной:</h2>
+            <p><a href="https://vk.ru/id506776393/" target="_blank">Это ссылка</a></p>
+
+            <h2>Задание 1</h2>
+            <button id="action-btn">Показать/Скрыть </button>
+            <p id="secret-text" class="hidden">Больше не нажимать </p>
+            <div class="content-right">
+
+            <h2>Форма обратной связи</h2>
+            <form id="contact-form" novalidate>
+                <div class="form-group">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" name="name">
+                    <div class="error-text" id="error-name"></div>
+                </div>
+                <div class="form-group">
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email">
+                    <div class="error-text" id="error-email"></div>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Телефон:</label>
+                    <input type="tel" id="phone" name="phone">
+                    <div class="error-text" id="error-phone"></div>
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение:</label>
+                    <textarea id="message" name="message" maxlength="500"></textarea>
+                    
+                    
+
+
+                    <div id="char-counter">0 / 500</div>
+                    <div class="error-text" id="error-message"></div>
+                </div>
+                <div class="form-group checkbox-group">
+                    <label>
+                        <input type="checkbox" id="consent" name="consent">
+                        Согласие на обработку данных
+                    </label>
+                    <div class="error-text" id="error-consent"></div>
+                </div>
+                <button type="submit">Отправить</button>
+                <div id="success-message" class="hidden">Форма успешно отправлена!</div>
+            </form>
+        </div>
+          
+        
+            <h2>Моё фото:</h2>
+            <img
+                src ='https://i.pinimg.com/originals/8d/2e/d9/8d2ed9b904fafa5470b7239cd4fffa2d.jpg?nii=t'
+                alt="cat"
+                class="profile-img"
+                />
+        </div>
+
+    </div>
+</body>
+</html>
+
+
+
+
